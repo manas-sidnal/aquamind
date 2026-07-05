@@ -1,0 +1,6 @@
+streamlit==1.58.0
+google-cloud-bigquery==3.27.0
+pandas
+plotly
+db-dtypes
+google-genai
