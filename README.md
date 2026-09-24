@@ -4,9 +4,6 @@
 
 AquaMind turns fragmented water data — sump levels, borewell yield, tanker logs, and rainfall — into daily, explainable "should I book a tanker today?" decisions for apartment facility managers and RWAs across Bangalore.
 
-## Live Demo
-🔗 **[https://aquamind-dashboard-668096641762.asia-south1.run.app](https://aquamind-dashboard-668096641762.asia-south1.run.app)**
-
 ## The Problem
 
 Bangalore faces a real, well-documented water security crisis — the city extracts roughly 800 MLD of groundwater against falling supply, and nearly half of Bangalore Urban's borewells have gone dry. Apartment facility managers currently book tankers *reactively*, after the sump is already critically low, leading to panic-pricing and avoidable shortages. There's no visibility into consumption trends, borewell decline, or rainfall-driven relief until it's too late.
